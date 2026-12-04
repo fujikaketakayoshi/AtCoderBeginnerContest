@@ -1,0 +1,25 @@
+import sys
+input = sys.stdin.readline
+
+N = int(input())
+
+grid = []
+for _ in range(N):
+  A = list(input().strip())
+  grid.append(A)
+print(grid)
+
+i = 1
+s = i
+e = N + 1 - i
+ngrid = grid.copy()
+for x in range(s, e + 1):
+  for y in range(s, e + 1):
+    # print(x, y, N + 1 - x)
+    # if 1 <= c < N + 1 and 1 <= N + 1 - r < N + 1:
+    print(x - 1, y - 1, y - 1, N + 1 - x - 1)
+    ngrid[y - 1][N + 1 - x - 1] = grid[x - 1][y - 1]
+    # ngrid[N + 1 - x - 1][y - 1] = grid[y - 1][x - 1]
+
+for row in ngrid:
+  print(''.join(row))
