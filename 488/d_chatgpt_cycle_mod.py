@@ -17,7 +17,7 @@ for s in range(N):
     if dist[s] != -1:
         continue
 
-    # ① 閉路検出
+    # ① 閉路（弱連結成分）検出
     visited = {}
     v = s
     d = 0
