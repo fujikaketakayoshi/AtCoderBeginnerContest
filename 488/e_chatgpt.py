@@ -52,7 +52,7 @@ class BIT:
         return x
 
 def check(x):
-    # (preA[r] - preA[l]) / (r - l) = x
+    # (preA[r] - preA[l]) / (r - l) < x
     # preA[r] - preA[l] < xr - xl
     # preA[r] - xr < preA[l] - xl
     # B[r] < B[l]
